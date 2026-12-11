@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Deletion — GameNest</title>
+  <meta name="description" content="Request deletion of your GameNest account (com.karthik.gamenest) directly inside the app or via email to karthikch834@gmail.com.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">G</span>
+        <span>GameNest</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+        <a class="active" href="account-deletion.html">Account Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Delete Your GameNest Account</h1>
+      <p>
+        Account deletion instructions for <strong>GameNest</strong> (<code>com.karthik.gamenest</code>), published by <strong>Karthik Ch</strong>.
+        You can delete your account either inside the app or by sending an email request to <strong>karthikch834@gmail.com</strong>.
+      </p>
+      <div class="meta-row">
+        <span class="pill">In-App Cooldown: 48 Hours</span>
+        <span class="pill">Email Support: karthikch834@gmail.com</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Option 1: Delete Your Account Inside the GameNest App</h2>
+      <p>If GameNest is still installed on your Android device, this is the fastest method:</p>
+      <ol>
+        <li>Open <strong>GameNest</strong> and tap the <strong>Profile</strong> icon in the top bar.</li>
+        <li>Make sure you are signed in to the account you want to delete (Email/Password or Google).</li>
+        <li>Scroll down and tap <strong>Delete Account</strong>.</li>
+        <li>Complete the <strong>3-step confirmation</strong>:
+          <ul>
+            <li><strong>Step 1:</strong> Review the items affected and tap <em>Continue to Delete</em>.</li>
+            <li><strong>Step 2:</strong> Type the word <code>delete</code> and tap <em>Confirm and Continue</em>.</li>
+            <li><strong>Step 3:</strong> Review the permanent-loss and Google Play subscription notice, then tap <em>Confirm Deletion (Start 48-Hour Cooldown)</em>.</li>
+          </ul>
+        </li>
+        <li>Your account enters a <strong>48-hour recovery cooldown</strong>. If you change your mind within 48 hours, open <strong>Profile &rarr; Recover Account</strong> and confirm recovery. Otherwise, all account data is permanently purged automatically after 48 hours.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Option 2: Request Account Deletion by Email (Outside the App)</h2>
+      <p>
+        If you have already uninstalled GameNest, lost access to your device, or prefer requesting deletion outside the app,
+        send an account deletion request email to
+        <a href="mailto:karthikch834@gmail.com?subject=GameNest%20Account%20Deletion%20Request">karthikch834@gmail.com</a>.
+      </p>
+      <p>To verify account ownership and avoid unauthorized deletions, please send the email from your registered email address and include:</p>
+      <ul>
+        <li><strong>To:</strong> <code>karthikch834@gmail.com</code></li>
+        <li><strong>Subject:</strong> <code>GameNest Account Deletion Request</code></li>
+        <li><strong>Your registered Email Address</strong> (Email/Password login or Google Sign-In address)</li>
+        <li><strong>Your 10-digit GameNest Account ID</strong> (shown on the Profile screen, if you have it saved)</li>
+        <li><strong>Confirmation statement:</strong> <em>&ldquo;Please permanently delete my GameNest account, purchases, and Virtual Coins.&rdquo;</em></li>
+      </ul>
+
+      <div class="callout">
+        <strong>Prepare Your Deletion Email Quickly</strong>
+        Enter your registered details below to pre-fill a deletion request in your email app addressed to <code>karthikch834@gmail.com</code>.
+        <form id="deletion-mail-form" class="form-grid" onsubmit="return openDeletionMail(event);">
+          <div>
+            <label for="user-email">Registered Email Address</label>
+            <input id="user-email" type="email" placeholder="you@example.com" required>
+          </div>
+          <div>
+            <label for="account-id">10-Digit GameNest Account ID (optional)</label>
+            <input id="account-id" type="text" inputmode="numeric" maxlength="10" placeholder="e.g. 4920184732">
+          </div>
+          <div class="actions">
+            <button type="submit" class="btn btn-primary">Send Account Deletion Email</button>
+            <button type="button" class="btn btn-secondary" onclick="copySupportEmail()">Copy Email Address</button>
+          </div>
+          <div id="copy-feedback" class="copy-status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>What Data Is Deleted &amp; Retention Period</h2>
+      <h3>Data Permanently Deleted</h3>
+      <ul>
+        <li>Your Firebase Authentication account (Email/Password login or Google Sign-In link).</li>
+        <li>Your Cloud Firestore profile (<code>users/{uid}</code>), display name, email address, and unique 10-digit Account ID lock (<code>accountCodes</code>).</li>
+        <li>Your Virtual Coin balance and all coin activity records (<code>coinTransactions</code>).</li>
+        <li>Your Ad-Free Pass entitlement records and store purchase history entries associated with your profile (<code>purchases</code>).</li>
+      </ul>
+
+      <h3>Retention &amp; Processing Timeline</h3>
+      <ul>
+        <li><strong>In-app requests:</strong> Deleted automatically by our scheduled backend purge once the <strong>48-hour recovery cooldown</strong> ends.</li>
+        <li><strong>Email requests to karthikch834@gmail.com:</strong> Ownership verification is initiated promptly upon receipt (typically within 48&ndash;72 hours), after which the same permanent deletion process is completed.</li>
+        <li><strong>Anti-fraud &amp; statutory logs:</strong> Minimal non-identifying payment anti-replay hashes (<code>purchaseTokens</code>) or transaction records required by Google Play or applicable tax/accounting law may be retained strictly to prevent abuse or comply with legal obligations.</li>
+      </ul>
+
+      <div class="callout danger">
+        <strong>Permanent Loss Warning</strong>
+        Once account deletion completes, your 10-digit Account ID, Virtual Coins, and synced Ad-Free Passes cannot be restored. Guests can still continue playing all 36 games offline without an account.
+      </div>
+
+      <div class="callout warning">
+        <strong>Active Google Play Subscriptions Must Be Canceled Separately</strong>
+        Deleting your GameNest account does <strong>not</strong> automatically cancel a recurring Monthly or Yearly Pass billed by Google Play.
+        Open the <strong>Google Play Store app &rarr; Payments &amp; subscriptions &rarr; Subscriptions</strong> to cancel auto-renewal and prevent future charges.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 GameNest • Karthik Ch</span>
+    <span><a href="privacy-policy.html">Privacy Policy</a> &bull; <a href="terms-and-conditions.html">Terms &amp; Conditions</a></span>
+  </footer>
+
+  <script>
+    function openDeletionMail(event) {
+      event.preventDefault();
+      var emailInput = document.getElementById('user-email').value.trim();
+      var accountId = document.getElementById('account-id').value.trim() || 'Not available';
+      var subject = encodeURIComponent('GameNest Account Deletion Request');
+      var body = encodeURIComponent(
+        'Hello GameNest Support,\n\n' +
+        'Please permanently delete my GameNest account and associated data.\n\n' +
+        'Registered Email: ' + emailInput + '\n' +
+        '10-Digit Account ID: ' + accountId + '\n' +
+        'App Package: com.karthik.gamenest\n\n' +
+        'I understand that all Virtual Coins, Ad-Free Passes, and purchase access will be permanently lost, ' +
+        'and that any recurring Google Play subscriptions must be canceled separately in Google Play -> Payments & subscriptions.\n'
+      );
+      window.location.href = 'mailto:karthikch834@gmail.com?subject=' + subject + '&body=' + body;
+      return false;
+    }
+
+    function copySupportEmail() {
+      var feedback = document.getElementById('copy-feedback');
+      var email = 'karthikch834@gmail.com';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(function () {
+          feedback.textContent = 'Copied karthikch834@gmail.com to clipboard.';
+        }, function () {
+          feedback.textContent = 'Email address: ' + email;
+        });
+      } else {
+        feedback.textContent = 'Email address: ' + email;
+      }
+    }
+  </script>
+</body>
+</html>

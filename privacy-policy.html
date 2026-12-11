@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — GameNest</title>
+  <meta name="description" content="Privacy Policy for the GameNest Android game collection app (com.karthik.gamenest).">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">G</span>
+        <span>GameNest</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a class="active" href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+        <a href="account-deletion.html">Account Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Privacy Policy</h1>
+      <p>
+        Applies to the GameNest mobile application (<code>com.karthik.gamenest</code>) on Android, published by Karthik Ch.
+      </p>
+      <div class="meta-row">
+        <span class="pill">Effective Date: December 11, 2026</span>
+        <span class="pill">Contact: karthikch834@gmail.com</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>1. Instant Guest Gameplay (No Required Account)</h2>
+      <p>
+        You can download, open, and play all 36 games inside GameNest immediately as a guest without creating an account.
+        When you play as a guest, your game preferences, scores, and round progress are saved locally on your device using Android storage (<code>SharedPreferences</code>).
+        GameNest does not require your name, email address, or sign-in simply to play games.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Information We Collect When You Create an Account</h2>
+      <p>
+        Account creation is optional and is requested only if you choose to sign in from the <strong>Profile</strong> screen or when you tap to purchase an <strong>Ad-Free Pass</strong> or <strong>Virtual Coins</strong> in the <strong>Store</strong>.
+        When you create or sign in to an account using <strong>Email &amp; Password</strong> or <strong>Continue with Google</strong>, we collect and store:
+      </p>
+      <ul>
+        <li><strong>Account Identity:</strong> Firebase Authentication User ID (<code>uid</code>), an assigned unique <strong>10-digit GameNest Account ID</strong>, email address, optional player display name, and sign-in provider (<code>password</code> or <code>google</code>).</li>
+        <li><strong>Technical &amp; Session Metadata:</strong> Platform (<code>android</code>), app version used when creating the account, account creation time, last sign-in timestamp, and profile update timestamps.</li>
+        <li><strong>Virtual Coin Ledger:</strong> Current coin balance, cumulative coins purchased and spent, and per-event coin transaction records (game ID, reason such as hint or continue, coin delta, and timestamps).</li>
+        <li><strong>Purchases &amp; Ad-Free Pass Entitlements:</strong> Pass type (Monthly, Yearly, or Lifetime), activation/expiry timestamps, auto-renewal state, list of covered/excluded game IDs, Google Play product ID, order ID, and a cryptographic SHA-256 hash of Google Play purchase tokens for anti-replay and restore verification.</li>
+      </ul>
+      <p>
+        All Google Play payments are processed directly by <strong>Google Play Billing</strong>. GameNest never receives or stores your credit card number, UPI details, or banking credentials.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>3. Advertising &amp; Third-Party SDKs</h2>
+      <p>GameNest uses trusted Google services to operate authentication, cloud sync, billing verification, and in-app ads:</p>
+      <ul>
+        <li><strong>Google Firebase (Authentication, Cloud Firestore, Cloud Functions):</strong> Used to authenticate your account, generate your 10-digit Account ID, sync coins and purchases across reinstalls/devices (hosted in region <code>asia-south1</code>), and handle password resets and deletion requests.</li>
+        <li><strong>Google Sign-In:</strong> Used when you tap <em>Continue with Google</em> so you can sign in with your Google Account.</li>
+        <li><strong>Google Play Billing:</strong> Used to display localized pricing, complete store transactions, verify subscription status, and restore purchases.</li>
+        <li><strong>Google Mobile Ads (AdMob):</strong> Used to show standard gameplay banner ads and optional user-initiated rewarded ads. When ads are enabled, Google Mobile Ads may collect device identifiers (such as the Android Advertising ID), IP address, app interactions, and crash/performance diagnostics in accordance with <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google&apos;s Advertising Privacy Policy</a>.</li>
+      </ul>
+      <p>
+        If you hold an active Ad-Free Pass covering a game, standard gameplay banner ads are disabled for that game (even during offline play until the cached pass expires).
+        Optional rewarded ads are separate and play only if you choose to watch an ad.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>4. Network Connectivity Checks &amp; Local Cache</h2>
+      <p>
+        GameNest checks whether your device has a validated internet connection (Android <code>ACCESS_NETWORK_STATE</code>) before loading ads, signing in, syncing purchases, or spending Virtual Coins from your cloud wallet.
+        For signed-in Ad-Free Pass holders, GameNest caches pass expiration metadata on your device so paid banner removal continues to work offline until the pass expires, and clears that cache upon sign-out.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. How We Use and Share Data</h2>
+      <p>We do not sell your personal information. Data is used strictly to:</p>
+      <ul>
+        <li>Provide optional cloud accounts, Password Reset emails, and purchase restoration across devices and reinstalls.</li>
+        <li>Verify Google Play purchases server-side, apply Ad-Free Passes, process coin transactions, and prevent fraud or token replay.</li>
+        <li>Respond to player support requests and fulfill account deletion requests.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>6. Data Retention &amp; Account Deletion</h2>
+      <p>
+        We retain your account data only while your account remains active. You can request deletion at any time either directly inside the GameNest app (<strong>Profile &rarr; Delete Account</strong>) or outside the app by emailing
+        <a href="mailto:karthikch834@gmail.com">karthikch834@gmail.com</a>.
+      </p>
+      <p>
+        In-app deletion requests enter a <strong>48-hour recovery cooldown</strong>. If you do not recover your account within 48 hours, automated cleanup permanently deletes your Firebase Authentication login, Firestore profile, 10-digit Account ID lock, purchase history, and Virtual Coin transaction records.
+        Minimal non-reusable anti-fraud token hashes or financial/tax records required by law or payment compliance may be retained where legally necessary.
+      </p>
+      <p>
+        Read full instructions on the <a href="account-deletion.html">Account Deletion page</a>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Children&apos;s Privacy</h2>
+      <p>
+        GameNest does not knowingly collect personal registration data from children under the age where parental consent is required by applicable law without verifiable guardian consent.
+        If you believe a child has registered an account and shared personal details, please email <a href="mailto:karthikch834@gmail.com">karthikch834@gmail.com</a> so we can promptly delete the account.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. Changes &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy as GameNest evolves and will update the effective date at the top of this page.
+        Questions or privacy requests can be sent anytime to <a href="mailto:karthikch834@gmail.com">karthikch834@gmail.com</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 GameNest • Karthik Ch</span>
+    <span><a href="terms-and-conditions.html">Terms &amp; Conditions</a> &bull; <a href="account-deletion.html">Account Deletion</a></span>
+  </footer>
+</body>
+</html>
